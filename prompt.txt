@@ -1,0 +1,1 @@
+Build a fast deterministic nonogram solver in TypeScript that answers all 10 puzzles of a set within the 60 second wall.

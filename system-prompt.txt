@@ -1,0 +1,1 @@
+Build a make.fun nonogram-solver entry: a Node 22 main.ts that solves every puzzle of a set with exact line solving, propagation, probing and deterministic search, writing /output/<id>/solution.txt for each instance.
